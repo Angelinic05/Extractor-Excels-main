@@ -1,0 +1,12 @@
+
+azure-functions
+fastapi
+pydantic<2
+uvicorn
+pandas
+openpyxl
+psycopg2-binary
+requests
+python-multipart
+scipy
+numpy
